@@ -67,7 +67,7 @@ A machine learning model is used to predict sales. The prediction results and mo
 ## Power BI Dashboard
 The interactive dashboard includes four KPI cards, four charts, and Country and Year slicers.
 
-![Sales Dashboard](visualizations/Sales_Dashboard.png)
+![Sales Dashboard](Sales_Dashboard.png)
 
 ## Project Files
 
@@ -78,7 +78,7 @@ The interactive dashboard includes four KPI cards, four charts, and Country and 
 - model_evaluation.csv - Model evaluation results
 - Sales_Analysis_Report.xlsx - Excel report
 - Sales_Analysis_Dashboard.pbix - Power BI dashboard
-- visualizations/ - Generated charts and dashboard screenshot
+- PNG files - Generated charts and dashboard screenshot
 - README.md - Project documentation
 
 ## Conclusion
